@@ -1,0 +1,107 @@
+/* Prevent adjustments of font size after orientation changes.  */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  height: 100%;
+}
+
+/*---- apply a natural box layout model to all elements -------*/
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    background: radial-gradient(circle at top, rgba(110, 79, 233, 0.25) 0%, rgba(20, 20, 30, 0.9) 45%, #000000 100%);
+    background-color: $secondaryColor;
+    font-family: $defaultFont;
+    font-weight: $normalWeight;
+    color: $fontColor;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 1rem $gutter;
+    gap: 8px;
+    h1 {
+        margin: 0;
+        font-size: 1.35rem;
+        font-weight: $normalWeight;
+    }
+    img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+#navWrapper {
+    background-color: rgba(255, 255, 255, .03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    margin: 0 $gutter;
+    border: 1px solid rgba(255, 255, 255, .2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .25);
+    border-radius: 16px;
+}
+
+nav {
+    ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        font-size: 1.15rem;
+        li {
+            flex: 1;
+        }
+    }
+    li.active {
+        background-color: rgba(255, 255, 255, .01);
+        backdrop-filter: blur(8px);
+        border-radius: 14px;
+        a {
+            color: #FFFFFF;
+            font-weight: $mediumWeight;
+            &:hover {
+                color: $primaryColor;
+            }
+        }
+    }
+    a {
+        display: block;
+        padding: 1rem;
+        color: rgba(255, 255, 255, .5);
+        text-decoration: none;
+        text-align: center;
+        &:hover {
+            color: $primaryColor;
+            font-weight: $mediumWeight;
+        }
+    }
+}
+
+#mainWrapper {
+    h1 {
+        margin: 2rem $gutter;
+        font-weight: $semiBoldWeight;
+    }
+}
+
+// footer here
+#footerWrapper {
+    margin-top: 8rem;
+    background-color: $primaryColor;
+}
+
+footer {
+    padding: 1rem $gutter;
+    p {
+        margin: 0;
+        font-size: .9rem;
+        text-align: center;
+    }
+}
